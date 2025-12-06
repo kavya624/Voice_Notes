@@ -1,0 +1,107 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-image: url('https://img1.picmix.com/output/stamp/normal/7/6/8/1/751867_a83c7.gif');  /* 🖼️ Path to your image */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 700px;
+    margin: 50px auto;
+    background: transparent; /* Removed white or semi-transparent background */
+    padding: 30px;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: none; /* Optional: removes shadow */
+}
+
+
+h1 {
+    font-size: 28px;
+    color: #f0eaea;
+}
+
+h2 {
+    margin-top: 30px;
+    font-size: 22px;
+    color: #f9f4f4;
+}
+
+.controls {
+    margin: 20px 0;
+}
+
+input[type="text"] {
+    padding: 10px;
+    font-size: 16px;
+    margin-bottom: 10px;
+    width: 60%;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.btn {
+    padding: 12px 24px;
+    font-size: 16px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    margin: 0 10px;
+    transition: background 0.3s ease;
+}
+
+.record {
+    background-color: #f44336;
+    color: white;
+}
+
+.record:hover {
+    background-color: #e53935;
+}
+
+.stop {
+    background-color: #555;
+    color: white;
+}
+
+.stop:hover {
+    background-color: #333;
+}
+
+.notes-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+.notes-list li {
+    margin-bottom: 25px;
+    padding: 16px;
+    background: #f0f0f0;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.notes-list audio {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.delete-btn {
+    background: none;
+    border: none;
+    color: red;
+    cursor: pointer;
+    font-size: 18px;
+    margin-left: 10px;
+}
+
+.transcription {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #555;
+}

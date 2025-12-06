@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Voice Notes Recorder 🎤</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎤 Voice Notes Recorder</h1>
+
+        <div class="controls">
+            <input type="text" id="title" placeholder="Enter a title">
+            <button id="record" class="btn record">⏺️ Record</button>
+            <button id="stop" class="btn stop" disabled>⏹️ Stop</button>
+        </div>
+
+        <input type="text" id="search" placeholder="Search notes..." onkeyup="filterNotes()">
+
+        <h2>📝 My Notes</h2>
+        <ul id="notes-list" class="notes-list">
+            {% for note in notes %}
+            <li>
+                <strong>{{ note.title }}</strong> <small>({{ note.timestamp }})</small><br>
+                <audio controls src="{{ url_for('uploaded_file', filename=note.filename) }}"></audio>
+                <a href="{{ url_for('uploaded_file', filename=note.filename) }}" download>⬇️ Download</a>
+                <form method="POST" action="/delete/{{ note.filename }}" style="display:inline;">
+                    <button type="submit" class="delete-btn">🗑️ Delete</button>
+                </form>
+                
+              <p><strong>🎯 Mood:</strong> {{ note.emoji }}</p>
+
+
+            </li>
+            {% endfor %}
+        </ul>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
